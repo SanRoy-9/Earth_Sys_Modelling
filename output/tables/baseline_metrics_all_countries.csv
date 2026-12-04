@@ -1,0 +1,13 @@
+Correlation ans Error Metrics For Baseline alpha ?=4,,,,,,,
+,,,,,,,
+,,,,,,,
+country,alpha,variable,label,r,rmse,bias,sum_r
+Germany,4,sm,Soil moisture,0.878,42.395,-26.279,2.405
+Germany,4,ro,Runoff,0.646,2.727,0.511,2.405
+Germany,4,et,Evapotranspiration,0.881,0.964,0.442,2.405
+Spain,4,sm,Soil moisture,0.749,112.675,-94.441,1.925
+Spain,4,ro,Runoff,0.337,0.466,0.083,1.925
+Spain,4,et,Evapotranspiration,0.839,0.707,0.188,1.925
+Sweden,4,sm,Soil moisture,-0.11,87.26,1.952,0.849
+Sweden,4,ro,Runoff,0.103,1.875,0.332,0.849
+Sweden,4,et,Evapotranspiration,0.856,1.225,0.125,0.849

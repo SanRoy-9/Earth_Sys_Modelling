@@ -1,0 +1,4 @@
+country,alpha,variable,label,r,rmse,bias,sum_r
+Spain,4,sm,Soil moisture,0.749,112.675,-94.441,1.925
+Spain,4,ro,Runoff,0.337,0.466,0.083,1.925
+Spain,4,et,Evapotranspiration,0.839,0.707,0.188,1.925

@@ -1,0 +1,7 @@
+country,alpha,is_baseline,r_sm,r_ro,r_et,sum_r,sm_change_pct,ro_change_pct,et_change_pct
+Sweden,2,False,-0.125,0.096,0.849,0.82,-11.24,6.26,-6.01
+Sweden,3,False,-0.117,0.101,0.853,0.837,-4.27,2.37,-2.3
+Sweden,4,True,-0.11,0.103,0.856,0.849,0.0,0.0,0.0
+Sweden,5,False,-0.103,0.104,0.858,0.859,2.87,-1.6,1.58
+Sweden,7,False,-0.094,0.106,0.86,0.873,6.44,-3.59,3.61
+Sweden,11,False,-0.084,0.107,0.863,0.886,9.89,-5.62,5.74

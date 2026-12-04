@@ -1,0 +1,4 @@
+country,alpha,variable,label,r,rmse,bias,sum_r
+Germany,4,sm,Soil moisture,0.878,42.395,-26.279,2.405
+Germany,4,ro,Runoff,0.646,2.727,0.511,2.405
+Germany,4,et,Evapotranspiration,0.881,0.964,0.442,2.405
