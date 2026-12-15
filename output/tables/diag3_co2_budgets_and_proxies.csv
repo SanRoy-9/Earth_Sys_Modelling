@@ -1,0 +1,7 @@
+country,hydrology,r_gpp_evi,r_gpp_ndvi,annual_gpp_gCm2yr,annual_reco_gCm2yr,annual_nee_gCm2yr,winter_nee_daily,summer_nee_daily
+Germany,baseline_hydro,0.75,0.597,1392.3,943.0,-449.3,0.553,-3.874
+Germany,modular_hydro,0.783,0.617,1466.3,1006.0,-460.3,0.568,-4.248
+Spain,baseline_hydro,0.483,0.282,450.3,381.7,-68.6,0.266,-0.268
+Spain,modular_hydro,0.119,-0.101,1299.5,846.8,-452.8,0.267,-2.673
+Sweden,baseline_hydro,0.643,0.561,617.9,491.9,-126.0,0.336,-1.996
+Sweden,modular_hydro,0.68,0.585,646.5,534.0,-112.5,0.337,-2.047
